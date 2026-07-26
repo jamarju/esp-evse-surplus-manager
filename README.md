@@ -1,6 +1,7 @@
 # esp-evse-surplus-manager
 
 [![Tests](https://github.com/jamarju/esp-evse-surplus-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/jamarju/esp-evse-surplus-manager/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ![esp-evse-surplus-manager banner](assets/esp-evse-surplus-manager-light.jpg)
 
@@ -96,3 +97,7 @@ The repo includes pure offline planner/controller tests:
 ```bash
 python3 -m unittest discover -s tests
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
